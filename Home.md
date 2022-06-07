@@ -1,3 +1,3 @@
 ## emprendimiento
-por: sergio bermudez
-colegio: fe y alegria aures
+por: # Sergio Bermudez
+colegio: Fe y Alegria Aures## 
